@@ -71,3 +71,26 @@ Estimated cost: $0.45
 
 2019-12-17T09:32:34-0800 exit 0
 ```
+```
+$ pypinfo pytest-mypy country
+Served from cache: False
+Data processed: 78.35 GiB
+Data billed: 78.35 GiB
+Estimated cost: $0.39
+
+| country | download_count |
+| ------- | -------------- |
+| US      |         71,734 |
+| IE      |          3,716 |
+| DE      |          2,429 |
+| FR      |          2,261 |
+| JP      |            842 |
+| SE      |            441 |
+| GB      |            423 |
+| AU      |            250 |
+| EU      |            227 |
+| ES      |            143 |
+| Total   |         82,466 |
+
+2019-12-25T19:59:55-0800 exit 0
+```
