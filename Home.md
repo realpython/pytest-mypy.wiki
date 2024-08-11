@@ -66,6 +66,29 @@ Estimated cost: $0.02
 2024-02-05T00:11:20-0800
 ```
 ``` console
+$ pypinfo --percent pytest-xdist version
+Served from cache: False
+Data processed: 1.82 GiB
+Data billed: 1.82 GiB
+Estimated cost: $0.01
+
+| version | percent | download_count |
+| ------- | ------- | -------------- |
+| 3.6.1   |  46.91% |      8,771,881 |
+| 3.3.1   |  21.10% |      3,945,146 |
+| 2.5.0   |  13.28% |      2,482,295 |
+| 3.5.0   |   9.72% |      1,817,008 |
+| 3.2.1   |   3.93% |        734,278 |
+| 1.34.0  |   1.32% |        247,675 |
+| 3.0.2   |   1.22% |        227,473 |
+| 2.2.1   |   1.03% |        192,800 |
+| 3.1.0   |   0.84% |        156,881 |
+| 3.2.0   |   0.66% |        122,646 |
+| Total   |         |     18,698,083 |
+
+2024-08-11T09:56:17-0700
+```
+``` console
 $ pypinfo --limit 50 --percent mypy version
 Served from cache: False
 Data processed: 1.35 GiB
